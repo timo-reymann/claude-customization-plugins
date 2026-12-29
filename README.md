@@ -1,5 +1,7 @@
 # claude-customization-plugins
 
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+
 A marketplace of Claude Code plugins that add output styles and hooks.
 
 ## Quick setup
